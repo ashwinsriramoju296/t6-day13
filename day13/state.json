@@ -1,0 +1,71 @@
+{
+  "track": 6,
+  "track_name": "TRANSMEDIA",
+  "season": 1,
+  "day": 13,
+  "hour": 13,
+  "date": "2026-12-31",
+  "universe": "THE SOVEREIGN GRID",
+  "subtitle": "The Silent Handover",
+  "pieces": [
+    {
+      "episode": "EP037",
+      "title": "The Turbine Kept Its Turn",
+      "industry": "Wind Energy",
+      "domain": "Transmedia",
+      "world": "Kuwait (The Flare)",
+      "pricing": "KWD 1,600 per turbine per month",
+      "skill": "li-post",
+      "notion_page_id": "4470f221-c729-81fa-988b-ef0bdecee925",
+      "notion_url": "https://app.notion.com/p/EP037-The-Turbine-Kept-Its-Turn-4470f221c72981fa988bef0bdecee925",
+      "canva_design_id": "DAHfRSRhBvg",
+      "asset_url": "https://www.codebuff.com/api/v1/generate-image/c979ee28-8297-4125-8605-9c77ec0bb734.jpg",
+      "instagram_post": "https://www.instagram.com/p/DhmfdipjcV6/",
+      "linkedin_post": "https://www.linkedin.com/feed/update/urn:li:share:7544275527378051072/",
+      "linear_issue": "SKL-224",
+      "status": "PASS"
+    },
+    {
+      "episode": "EP038",
+      "title": "The House Kept Its Welcome",
+      "industry": "Luxury Hospitality",
+      "domain": "Transmedia",
+      "world": "Monaco (The Harbor Crown)",
+      "pricing": "EUR 1,400 per house per month",
+      "skill": "li-human",
+      "notion_page_id": "4470f221-c729-8179-8390-d0e0ebafa51a",
+      "notion_url": "https://app.notion.com/p/EP038-The-House-Kept-Its-Welcome-4470f221c72981798390d0e0ebafa51a",
+      "canva_design_id": "DAHfRUXvm1M",
+      "asset_url": "https://www.codebuff.com/api/v1/generate-image/17638274-ab06-41e2-b528-4eab779bcc94.jpg",
+      "instagram_post": "https://www.instagram.com/p/DhmfeQUjbMn/",
+      "linkedin_post": "https://www.linkedin.com/feed/update/urn:li:share:7544275531123486720/",
+      "linear_issue": "SKL-225",
+      "status": "PASS"
+    },
+    {
+      "episode": "EP039",
+      "title": "The Scan Kept Its Sight",
+      "industry": "Medical Imaging",
+      "domain": "Transmedia",
+      "world": "EU (The Ledger)",
+      "pricing": "EUR 1,200 per suite per month",
+      "skill": "canvas-design",
+      "notion_page_id": "4470f221-c729-81dd-987b-dbf74275ad2b",
+      "notion_url": "https://app.notion.com/p/EP039-The-Scan-Kept-Its-Sight-4470f221c72981dd987bdbf74275ad2b",
+      "canva_design_id": "DAHfRTpmq20",
+      "asset_url": "https://www.codebuff.com/api/v1/generate-image/a2fd8ef8-6c8b-4b36-b093-7efffb79ac4e.jpg",
+      "instagram_post": "https://www.instagram.com/p/DhmffCgDfC_/",
+      "linkedin_post": "https://www.linkedin.com/feed/update/urn:li:share:7544275534541656065/",
+      "linear_issue": "SKL-226",
+      "status": "PASS"
+    }
+  ],
+  "tracker_rows": {
+    "master": [2892, 2893, 2894],
+    "track6": [11, 12, 13]
+  },
+  "repo": "https://github.com/ashwinsriramoju296/t6-day13",
+  "jira_comment_id": "10123",
+  "slack_ts": "1798695475.081979",
+  "slack_channel": "C0BHUMVR9FH"
+}
