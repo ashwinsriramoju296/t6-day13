@@ -6,7 +6,7 @@ Season One, no reset. 3 pieces: EP037, EP038, EP039.
 - EP037 - The Turbine Kept Its Turn. Wind Energy. Kuwait (The Flare). Pricing KWD 1,600 per turbine per month. Skill li-post. Status PASS.
   - Notion: https://app.notion.com/p/EP037-The-Turbine-Kept-Its-Turn-4470f221c72981fa988bef0bdecee925
   - Instagram: https://www.instagram.com/p/DhmfdipjcV6/
-  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7544275527378051072/
+  - LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7544277159150866433/
   - Canva design id: DAHfRSRhBvg
   - Asset: https://www.codebuff.com/api/v1/generate-image/c979ee28-8297-4125-8605-9c77ec0bb734.jpg
 
